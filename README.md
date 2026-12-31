@@ -15,6 +15,13 @@
 - 插件更新：读取 `plugins.json`，只安装远端版本更高的插件，不降级；可覆盖官方、内置自定义和用户自定义插件。
 - 仅公开文件；不要把 GitHub Token 或任何登录态数据提交到本仓库。
 
+## 官方插件源备份（AGPL-3.0）
+
+- `upstream/` 是官方 [twobirdsfly/Hentai-Park](https://github.com/twobirdsfly/Hentai-Park) 的插件源/运行时**未修改克隆**（commit 见 `upstream/COMMIT`、`upstream/NOTICE.md`），原样保留 AGPL-3.0 `upstream/LICENSE` 与署名。
+- 本仓库根目录 `LICENSE` 同为 AGPL-3.0；再分发本仓库或其中官方插件代码时必须保留原作者署名、许可证与对应源码。
+- 官方 GitHub 不可用时，App 的插件索引/更新包会回退到 `upstream/` 镜像；官方恢复后仍优先官方源。
+- `upstream/Hentai-Park-main.tar.gz` 供 App 整包回退下载，内容与 `upstream/` 镜像一致。
+
 ## 发布流程
 
 1. 更新 `version.json`（版本/versionCode/assetVersion/changelog/APK URL）。
