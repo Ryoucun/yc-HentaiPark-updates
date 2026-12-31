@@ -1,0 +1,15 @@
+{
+  "versionName": "1.1.32",
+  "versionCode": 1231,
+  "assetVersion": "v201",
+  "publishedAt": "2027-01-01T06:34:54+08:00",
+  "apkUrl": "https://github.com/Ryoucun/yc-HentaiPark-updates/releases/download/v1.1.32/yc-HentaiPark-v1.1.32.apk",
+  "releasePage": "https://github.com/Ryoucun/yc-HentaiPark-updates/releases/tag/v1.1.32",
+  "changelog": [
+    "新增公开图片/JSON/HTML 的 P2P 共享缓存 CDN（默认关闭，可关闭上传）。",
+    "新增在线信标、在线/共享人数、P2P 检测报告；共享上限与状态页缓存上限统一。",
+    "服务页新增实验性功能 P2P 数据卡片，详细信息显示完整数据与原始 JSON。",
+    "通知栏新增下载进度与共享状态，点击可跳转下载管理或网络优化。",
+    "修复搜索旁全部站点、翻译包管理等下拉菜单无法下滑；修复自定义站点保存无反应、插件倒更新。"
+  ]
+}
