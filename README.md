@@ -28,3 +28,7 @@
 2. 创建 GitHub Release（tag `vX.Y.Z`），上传 `yc-HentaiPark-vX.Y.Z.apk`。
 3. 如需更新插件：更新 `plugins.json` 中版本并替换 `plugins/<key>.js`。
 4. 用户 App 检查时会优先尝试本仓库 raw / jsDelivr，失败后回退官方内置源。
+
+## 当前版本
+
+- `1.1.33`（versionCode 1232 / v202）：App 更新提示、GitHub 插件更新合并、官方插件源镜像回退。

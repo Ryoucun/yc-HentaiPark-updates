@@ -1,15 +1,14 @@
 {
-  "versionName": "1.1.32",
-  "versionCode": 1231,
-  "assetVersion": "v201",
-  "publishedAt": "2027-01-01T06:34:54+08:00",
-  "apkUrl": "https://github.com/Ryoucun/yc-HentaiPark-updates/releases/download/v1.1.32/yc-HentaiPark-v1.1.32.apk",
-  "releasePage": "https://github.com/Ryoucun/yc-HentaiPark-updates/releases/tag/v1.1.32",
+  "versionName": "1.1.33",
+  "versionCode": 1232,
+  "assetVersion": "v202",
+  "publishedAt": "2027-01-01T07:53:10+08:00",
+  "apkUrl": "https://github.com/Ryoucun/yc-HentaiPark-updates/releases/download/v1.1.33/yc-HentaiPark-v1.1.33.apk",
+  "releasePage": "https://github.com/Ryoucun/yc-HentaiPark-updates/releases/tag/v1.1.33",
   "changelog": [
-    "新增公开图片/JSON/HTML 的 P2P 共享缓存 CDN（默认关闭，可关闭上传）。",
-    "新增在线信标、在线/共享人数、P2P 检测报告；共享上限与状态页缓存上限统一。",
-    "服务页新增实验性功能 P2P 数据卡片，详细信息显示完整数据与原始 JSON。",
-    "通知栏新增下载进度与共享状态，点击可跳转下载管理或网络优化。",
-    "修复搜索旁全部站点、翻译包管理等下拉菜单无法下滑；修复自定义站点保存无反应、插件倒更新。"
+    "App 更新提示接入 GitHub 更新源：启动自动检查新版本，设置页可检查 App 更新，一键前往 GitHub 下载。",
+    "插件更新列表合并官方源与 GitHub 插件源，可同时应用两层更新；GitHub 插件更新写入独立覆盖层，不破坏 APK 内置文件。",
+    "官方 Hentai-Park 插件源/运行时新增 AGPL-3.0 合规镜像；官方 GitHub 不可用时，插件索引与整包更新自动回退到镜像。",
+    "保留 1.1.32 的 P2P 共享缓存 CDN、在线信标、检测报告、通知栏进度、服务页实验性数据展示与所有修复。"
   ]
 }
