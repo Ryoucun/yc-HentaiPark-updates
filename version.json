@@ -1,14 +1,13 @@
 {
-  "versionName": "1.1.34",
-  "versionCode": 1233,
-  "assetVersion": "v203",
-  "publishedAt": "2027-01-01T08:15:57+08:00",
-  "apkUrl": "https://github.com/Ryoucun/yc-HentaiPark-updates/releases/download/v1.1.34/yc-HentaiPark-v1.1.34.apk",
-  "releasePage": "https://github.com/Ryoucun/yc-HentaiPark-updates/releases/tag/v1.1.34",
+  "versionName": "1.1.35",
+  "versionCode": 1234,
+  "assetVersion": "v204",
+  "publishedAt": "2027-01-01T08:32:25+08:00",
+  "apkUrl": "https://github.com/Ryoucun/yc-HentaiPark-updates/releases/download/v1.1.35/yc-HentaiPark-v1.1.35.apk",
+  "releasePage": "https://github.com/Ryoucun/yc-HentaiPark-updates/releases/tag/v1.1.35",
   "changelog": [
-    "从链接/仓库导入不再限制 40 个：预览按索引全部读取（该第三方仓库 417 个全部显示），导入分批并发处理。",
-    "重复 key 在导入前可选择具体版本/来源；与现有站点同 key（含官方、内置、用户源）或版本不同，逐项选择保留现有或用导入版本覆盖。",
-    "用户选择覆盖后写入用户层并优先生效；选择保留则跳过，不再静默跳过或自动覆盖。",
-    "保留 1.1.33 的 GitHub App 更新提示、插件更新源与官方 AGPL 镜像回退。"
+    "修复插件更新后仍反复提示同一更新：调整合并优先级为 官方 < 内置自定义 < GitHub 插件源 < 用户覆盖，feed 版本不再被 APK 内置旧版本盖住。",
+    "回退此前测试用的 GGBases feed 版本 0.0.2 → 0.0.1，并去掉测试标记；不会再无意义提示更新。",
+    "保留 1.1.34 的 URL 导入取消 40 条限制、重复/版本冲突由用户选择。"
   ]
 }

@@ -1,4 +1,3 @@
-// feed-managed: yc-HentaiPark-updates
 /*
  * GGBases（Galgame 索引/磁力站）内置自定义源。
  * 最新地址来自 https://gitlab.com/ggbases/address ：
